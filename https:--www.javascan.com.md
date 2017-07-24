@@ -1,0 +1,1 @@
+JavaScan.com is the leading independent resource for Java developers, students and enthusiasts who want to learn more about Java and related technologies from professional developers and trusted industry experts. JavaScan.com reaches the core audience of IT professionals who are planning, developing, deploying, and integrating Java-based solutions on an enterprise level.
